@@ -17,3 +17,6 @@ next-env.d.ts
 /ml/results/*.pt
 /ml/results/*.pth
 /ml/results/*.zip
+/ml/results_v2/*.pt
+/ml/results_v2/*_lightgbm.txt
+/ml/__pycache__

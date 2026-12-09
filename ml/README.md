@@ -51,6 +51,7 @@ python transitions.py      --src EDT-Datasets --out results   # Markov + Bayesia
 | `transitions.py` | Markov (MLE) + Bayesian (Dirichlet) sleep transitions |
 | `run_all.py` | runs everything, writes `results/summary.json` |
 | `evaluate.py` | tests every saved model on held-out data (baselines, stricter split, GAN fidelity, GAN vs SMOTE) and writes `results/eval/` |
+| `train_sleep_v2.py`, `train_forecaster_v2.py`, `evaluate_v2.py` | v2 retrain: LightGBM + 1D-CNN/BiGRU sleep staging on verified nights, 1/5/15-minute HR forecasting, charts |
 | `pipeline.py` | lightweight variant that also exports the web app's `public/data/*.json` |
 
 ## Outputs (in `results/`)
@@ -62,7 +63,7 @@ python transitions.py      --src EDT-Datasets --out results   # Markov + Bayesia
 
 After a GPU run, commit the figures and JSON (small); the `.pt` checkpoints are git-ignored by default.
 
-**Latest GPU run and test results: see [RESULTS.md](RESULTS.md).**
+**Results: v1 in [RESULTS.md](RESULTS.md); the v2 retrain (better sleep staging, 1/5/15-minute forecasting, data audit) in [RESULTS_v2.md](RESULTS_v2.md).**
 
 ## What the run demonstrates (Review 2)
 
