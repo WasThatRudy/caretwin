@@ -1,0 +1,18 @@
+CareTwin sleep v2 run (train_sleep_v2.py)
+date: 2026-12-09 18:59:28 +0530
+gpu: NVIDIA GeForce RTX 4050 Laptop GPU, 610.62
+torch 2.11.0+cu128 | lightgbm 4.7.0 | sklearn 1.9.1
+code: 12ec344 + working tree
+
+[sleep_v2] device=cuda nights=78 labeled minutes=34054 shares={'deep': np.float64(0.235), 'light': np.float64(0.48), 'rem': np.float64(0.17), 'wake': np.float64(0.115)}
+  fold 1/5: test nights 16  macroF1  LGBM 0.240  CNN-BiGRU 0.245  ens 0.237  v1-recipe 0.157
+  fold 2/5: test nights 16  macroF1  LGBM 0.292  CNN-BiGRU 0.268  ens 0.293  v1-recipe 0.315
+  fold 3/5: test nights 16  macroF1  LGBM 0.766  CNN-BiGRU 0.913  ens 0.886  v1-recipe 0.901
+  fold 4/5: test nights 15  macroF1  LGBM 0.827  CNN-BiGRU 0.967  ens 0.934  v1-recipe 0.858
+  fold 5/5: test nights 15  macroF1  LGBM 0.718  CNN-BiGRU 0.893  ens 0.794  v1-recipe 0.880
+[sleep_v2] majority        macroF1 0.162±0.012  bal-acc 0.250  kappa 0.000  acc 0.483
+[sleep_v2] v1_recipe_lstm  macroF1 0.622±0.320  bal-acc 0.652  kappa 0.532  acc 0.662
+[sleep_v2] lightgbm        macroF1 0.568±0.250  bal-acc 0.577  kappa 0.446  acc 0.632
+[sleep_v2] cnn_bigru       macroF1 0.657±0.328  bal-acc 0.666  kappa 0.544  acc 0.693
+[sleep_v2] ensemble        macroF1 0.629±0.301  bal-acc 0.638  kappa 0.516  acc 0.680
+[sleep_v2] done in 666.9s

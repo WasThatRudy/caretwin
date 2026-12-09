@@ -1,5 +1,11 @@
 # CareTwin: GPU training and test results (Review 2)
 
+> **Update: see [RESULTS_v2.md](RESULTS_v2.md) for the v2 retrain.** It improves sleep staging (macro-F1 0.30 → 0.42
+> and kappa 0.08 → 0.24 on verified nights) and moves forecasting to 1, 5 and 15 minutes ahead, where the models
+> now beat persistence by up to 12.8%. It also found that the fused file used below for the sleep LSTM and the GAN
+> study (Nov 2024 to Jan 2025) cannot be checked against the raw heart-rate recording, and disagrees with the
+> other per-minute export by 9.1 bpm on shared minutes. Treat the section 2, 4 and 5 numbers below with that caveat.
+
 All models were trained and tested on the base paper's real published dataset
 (Momand et al., IEEE Access 2025, [EDT-Datasets](https://github.com/mommand/EDT-Datasets), Fitbit Sense 2).
 Nothing here uses mock data. Every number below is read from `results/*.json` and `results/eval/eval_metrics.json`,

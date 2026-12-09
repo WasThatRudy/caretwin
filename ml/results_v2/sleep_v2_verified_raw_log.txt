@@ -1,0 +1,16 @@
+CareTwin sleep v2 run: train_sleep_v2.py --era verified --raw --save-models
+date: 2026-12-09 19:23:13 +0530
+
+[sleep_v2:verified_raw] device=cuda nights=32 (test pool 32, train-only 0) test-pool labeled minutes=11849 features=50 shares={'deep': 0.229, 'light': 0.51, 'rem': 0.202, 'wake': 0.059}
+  fold 1/6: test nights 6  macroF1  LGBM 0.285  CNN-BiGRU 0.283  ens 0.289  v1-recipe 0.253
+  fold 2/6: test nights 6  macroF1  LGBM 0.295  CNN-BiGRU 0.279  ens 0.304  v1-recipe 0.285
+  fold 3/6: test nights 5  macroF1  LGBM 0.337  CNN-BiGRU 0.263  ens 0.291  v1-recipe 0.235
+  fold 4/6: test nights 5  macroF1  LGBM 0.468  CNN-BiGRU 0.481  ens 0.500  v1-recipe 0.338
+  fold 5/6: test nights 5  macroF1  LGBM 0.531  CNN-BiGRU 0.643  ens 0.651  v1-recipe 0.278
+  fold 6/6: test nights 5  macroF1  LGBM 0.452  CNN-BiGRU 0.494  ens 0.505  v1-recipe 0.421
+[sleep_v2:verified_raw] majority        macroF1 0.168±0.010  bal-acc 0.250  kappa 0.000  acc 0.508
+[sleep_v2:verified_raw] v1_recipe_lstm  macroF1 0.302±0.062  bal-acc 0.373  kappa 0.080  acc 0.317
+[sleep_v2:verified_raw] lightgbm        macroF1 0.395±0.094  bal-acc 0.410  kappa 0.198  acc 0.480
+[sleep_v2:verified_raw] cnn_bigru       macroF1 0.407±0.142  bal-acc 0.420  kappa 0.231  acc 0.509
+[sleep_v2:verified_raw] ensemble        macroF1 0.423±0.138  bal-acc 0.433  kappa 0.242  acc 0.516
+[sleep_v2:verified_raw] done in 501.9s

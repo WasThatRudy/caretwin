@@ -1,0 +1,10 @@
+CareTwin forecaster v2 run (train_forecaster_v2.py)
+date: 2026-12-09 19:00:41 +0530
+gpu: NVIDIA GeForce RTX 4050 Laptop GPU, 610.62
+
+[forecast_v2] device=cuda minutes=152934 windows train/val/test=23410/4957/4957 sd=14.82
+  dlinear  1min: RMSE 3.64 skill +0.022  5min: RMSE 6.36 skill +0.073  15min: RMSE 8.26 skill +0.119
+  tcn      1min: RMSE 3.61 skill +0.030  5min: RMSE 6.39 skill +0.068  15min: RMSE 8.26 skill +0.119
+  gru      1min: RMSE 3.55 skill +0.045  5min: RMSE 6.30 skill +0.081  15min: RMSE 8.18 skill +0.128
+  bilstm   1min: RMSE 3.57 skill +0.039  5min: RMSE 6.35 skill +0.075  15min: RMSE 8.27 skill +0.118
+  persistence 1min: RMSE 3.72  5min: RMSE 6.86  15min: RMSE 9.38
