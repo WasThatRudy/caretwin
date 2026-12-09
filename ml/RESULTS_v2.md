@@ -24,8 +24,11 @@ The v1 results in [RESULTS.md](RESULTS.md) are left as they were, with a caveat 
 | HR forecast, +5 min RMSE | 6.86 bpm (persistence) | **6.30 bpm** (GRU, 8.1% lower) | same |
 
 "Before" for sleep is the v1 recipe (10-minute LSTM on heart rate + hour) retrained under exactly the same
-night-held-out protocol, so the two rows are directly comparable. The v2 ensemble beat it on all 6 folds
-(a sign test gives p ≈ 0.03). The fold-to-fold spread is wide because each fold holds only 5 or 6 nights.
+night-held-out protocol, so the two rows are directly comparable. The v2 ensemble beat it on all 6 folds.
+One caution: the "after" row is the best of several models and configurations compared on the same 32 test
+nights, so it is slightly optimistic. The simplest comparison, plain LightGBM on minute heart rate (no HRV, no
+ensemble), still beats the v1 recipe on 5 of 6 folds (macro-F1 0.380 vs 0.302), so the improvement does not
+depend on that choice. The fold-to-fold spread is wide because each fold holds only 5 or 6 nights.
 
 ---
 
